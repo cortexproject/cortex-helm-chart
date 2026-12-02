@@ -2,6 +2,8 @@
 
 ## master / unreleased
 
+* [ENHANCEMENT] Parquet converter: add a PodDisruptionBudget, set with `parquet_converter.podDisruptionBudget`, like the other components #707
+
 ## 3.7.1 / 2026-12-07
 
 * [DEPENDENCY] Update Helm release rollout-operator to v0.56.0 #704

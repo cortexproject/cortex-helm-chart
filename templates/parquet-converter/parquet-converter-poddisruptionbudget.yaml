@@ -1,0 +1,14 @@
+{{- if and (gt (int .Values.parquet_converter.replicas) 1) (.Values.parquet_converter.podDisruptionBudget) (.Values.parquet_converter.enabled) }}
+apiVersion: {{ include "cortex.pdbVersion" . }}
+kind: PodDisruptionBudget
+metadata:
+  name: {{ include "cortex.parquetConverterFullname" . }}
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "cortex.parquetConverterLabels" . | nindent 4 }}
+spec:
+  selector:
+    matchLabels:
+      {{- include "cortex.parquetConverterSelectorLabels" . | nindent 6 }}
+  {{- toYaml .Values.parquet_converter.podDisruptionBudget | nindent 2 }}
+{{- end }}
