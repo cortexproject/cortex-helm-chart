@@ -2,6 +2,8 @@
 
 ## master / unreleased
 
+* [FEATURE] Add `query_frontend.autoscaling` to create a HorizontalPodAutoscaler for the query-frontend, for setups that use the query-scheduler #706
+
 ## 3.7.1 / 2026-12-07
 
 * [DEPENDENCY] Update Helm release rollout-operator to v0.56.0 #704
