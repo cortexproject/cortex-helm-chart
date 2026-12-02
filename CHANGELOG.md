@@ -2,6 +2,8 @@
 
 ## master / unreleased
 
+* [ENHANCEMENT] Parquet converter: add a PodDisruptionBudget, set with `parquet_converter.podDisruptionBudget`, like the other components #707
+
 ## 3.7.0 / 2026-11-20
 
 * [ENHANCEMENT] Render `podAnnotations` with `tpl`, so the default `prometheus.io/port` annotations follow `config.server.http_listen_port` #410
