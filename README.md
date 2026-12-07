@@ -743,7 +743,7 @@ Kubernetes: `^1.19.0-0`
 | query_frontend.&ZeroWidthSpace;affinity.&ZeroWidthSpace;podAntiAffinity.&ZeroWidthSpace;preferredDuringSchedulingIgnoredDuringExecution[0].&ZeroWidthSpace;weight | int | `100` |  |
 | query_frontend.&ZeroWidthSpace;annotations | object | `{}` |  |
 | query_frontend.&ZeroWidthSpace;autoscaling.&ZeroWidthSpace;behavior | object | `{}` | Ref: https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/#support-for-configurable-scaling-behavior |
-| query_frontend.&ZeroWidthSpace;autoscaling.&ZeroWidthSpace;enabled | bool | `false` | Creates a HorizontalPodAutoscaler for the query-frontend pods. Only scale the query-frontend when the query-scheduler is enabled, otherwise the query queue lives in the query-frontend. Ref: https://cortexmetrics.io/docs/operations/scaling-query-frontend/ |
+| query_frontend.&ZeroWidthSpace;autoscaling.&ZeroWidthSpace;enabled | bool | `false` | Creates a HorizontalPodAutoscaler for the query-frontend pods. Only takes effect when query_scheduler.enabled is true, since otherwise the query queue lives in the query-frontend. Ref: https://cortexmetrics.io/docs/operations/scaling-query-frontend/ |
 | query_frontend.&ZeroWidthSpace;autoscaling.&ZeroWidthSpace;extraMetrics | list | `[]` | Optional custom and external metrics for the query-frontend pods to scale on |
 | query_frontend.&ZeroWidthSpace;autoscaling.&ZeroWidthSpace;maxReplicas | int | `10` |  |
 | query_frontend.&ZeroWidthSpace;autoscaling.&ZeroWidthSpace;minReplicas | int | `2` |  |

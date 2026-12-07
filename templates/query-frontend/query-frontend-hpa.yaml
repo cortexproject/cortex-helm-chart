@@ -1,4 +1,4 @@
-{{- if and .Values.query_frontend.enabled .Values.query_frontend.autoscaling.enabled -}}
+{{- if and .Values.query_frontend.enabled .Values.query_frontend.autoscaling.enabled .Values.query_scheduler.enabled -}}
 {{- with .Values.query_frontend.autoscaling -}}
 apiVersion: {{ include "cortex.hpaVersion" $ }}
 kind: HorizontalPodAutoscaler

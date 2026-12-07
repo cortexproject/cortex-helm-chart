@@ -926,8 +926,8 @@ query_frontend:
   replicas: 2
 
   autoscaling:
-    # -- Creates a HorizontalPodAutoscaler for the query-frontend pods. Only scale the query-frontend
-    # when the query-scheduler is enabled, otherwise the query queue lives in the query-frontend.
+    # -- Creates a HorizontalPodAutoscaler for the query-frontend pods. Only takes effect when
+    # query_scheduler.enabled is true, since otherwise the query queue lives in the query-frontend.
     # Ref: https://cortexmetrics.io/docs/operations/scaling-query-frontend/
     enabled: false
     minReplicas: 2
