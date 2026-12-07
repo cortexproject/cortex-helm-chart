@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'New version (e.g. 1.2.3). If omitted, bumps based on changelog.'
+        description: 'New version (e.g. 1.2.3). If omitted, bumps based on conventional-commit PR titles since the last release.'
         required: false
         type: string
 
@@ -60,8 +60,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.CORTEX_HELM_CHART_CI_TOKEN }}
         run: |
           git checkout -b release-${{ steps.version.outputs.new_version }}
-          git add Chart.yaml README.md CHANGELOG.md docs/
-          git commit -s -m "Release ${{ steps.version.outputs.new_version }}"
+          git add Chart.yaml README.md docs/
+          git commit -s -m "chore(release): ${{ steps.version.outputs.new_version }}"
           git push --force origin release-${{ steps.version.outputs.new_version }}
 
           # Check if a PR already exists for this head branch
@@ -69,11 +69,11 @@ jobs:
           if [ -n "$existing_pr" ]; then
             echo "PR #$existing_pr already exists — updating title/body"
             gh pr edit "$existing_pr" \
-              --title "Release ${{ steps.version.outputs.new_version }}" \
+              --title "chore(release): ${{ steps.version.outputs.new_version }}" \
               --body "Automated release PR for version ${{ steps.version.outputs.new_version }}"
           else
             gh pr create \
-              --title "Release ${{ steps.version.outputs.new_version }}" \
+              --title "chore(release): ${{ steps.version.outputs.new_version }}" \
               --body "Automated release PR for version ${{ steps.version.outputs.new_version }}" \
               --base ${{ github.ref_name }} \
               --head release-${{ steps.version.outputs.new_version }}
