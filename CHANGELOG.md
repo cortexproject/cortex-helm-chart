@@ -2,6 +2,8 @@
 
 ## master / unreleased
 
+## 3.7.2 / 2026-12-07
+
 ## 3.7.1 / 2026-12-07
 
 * [DEPENDENCY] Update Helm release rollout-operator to v0.56.0 #704
