@@ -21,7 +21,6 @@ ct.yaml
 ci/
 README.md.gotmpl
 .prettierignore
-CHANGELOG.md
 MAINTAINERS.md
 LICENSE
 Makefile

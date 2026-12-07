@@ -1,0 +1,33 @@
+name: Conventional Commits
+
+# Separate from lint-test so that editing a PR title re-runs only this quick check,
+# not the slow chart install tests.
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: conventional-commits-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  conventional-commits:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      # The PR title becomes the squash-merge commit subject (and the release note) and drives the
+      # version bump in tools/bump-version.sh. Single-commit PRs are squash-merged using the commit
+      # subject, so commits are checked too.
+      - name: Check PR title and commit messages
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: ./tools/check-conventional.sh --title "$PR_TITLE" --commits "$BASE_SHA..$HEAD_SHA"

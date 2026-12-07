@@ -30,7 +30,7 @@ jobs:
             git config user.name "$(git log -1 --format='%an')"
             git config user.email "$(git log -1 --format='%ae')"
             git add README.md
-            git commit -s -m "Auto-update README.md" \
+            git commit -s -m "docs: auto-update README.md" \
               -m "Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
             git push
             echo "updated=true" >> "$GITHUB_OUTPUT"
