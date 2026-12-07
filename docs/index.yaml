@@ -3,7 +3,60 @@ entries:
   cortex:
   - apiVersion: v2
     appVersion: v1.22.0
-    created: "2026-12-07T20:27:46.032153891Z"
+    created: "2026-12-07T20:33:31.69105458Z"
+    dependencies:
+    - alias: memcached-frontend
+      condition: memcached-frontend.enabled
+      name: memcached
+      repository: https://charts.bitnami.com/bitnami
+      version: 6.14.0
+    - alias: memcached-blocks-index
+      condition: memcached-blocks-index.enabled
+      name: memcached
+      repository: https://charts.bitnami.com/bitnami
+      version: 6.14.0
+    - alias: memcached-blocks
+      condition: memcached-blocks.enabled
+      name: memcached
+      repository: https://charts.bitnami.com/bitnami
+      version: 6.14.0
+    - alias: memcached-blocks-metadata
+      condition: memcached-blocks-metadata.enabled
+      name: memcached
+      repository: https://charts.bitnami.com/bitnami
+      version: 6.14.0
+    - alias: memcached-parquet-labels
+      condition: memcached-parquet-labels.enabled
+      name: memcached
+      repository: https://charts.bitnami.com/bitnami
+      version: 6.14.0
+    - alias: rollout_operator
+      condition: rollout_operator.enabled
+      name: rollout-operator
+      repository: https://grafana.github.io/helm-charts
+      version: 0.56.0
+    description: Horizontally scalable, highly available, multi-tenant, long term
+      Prometheus.
+    digest: 00ab95e743ea1e018b1d5b9b2244afabd1dfbdef6db1bec673f099381c3d0fb8
+    home: https://cortexmetrics.io/
+    icon: https://avatars2.githubusercontent.com/u/43045022?s=200&v=4
+    kubeVersion: ^1.19.0-0
+    maintainers:
+    - email: thayward@infoblox.com
+      name: Tom Hayward
+      url: https://github.com/kd7lxl
+    - email: niclas.schad@stackit.cloud
+      name: Niclas Schad
+      url: https://github.com/nschad
+    name: cortex
+    sources:
+    - https://github.com/cortexproject/cortex-helm-chart
+    urls:
+    - https://cortexproject.github.io/cortex-helm-chart/cortex-3.7.2.tgz
+    version: 3.7.2
+  - apiVersion: v2
+    appVersion: v1.22.0
+    created: "2026-12-07T20:33:31.683404352Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -56,7 +109,7 @@ entries:
     version: 3.7.1
   - apiVersion: v2
     appVersion: v1.22.0
-    created: "2026-12-07T20:27:46.024876526Z"
+    created: "2026-12-07T20:33:31.675909233Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -109,7 +162,7 @@ entries:
     version: 3.7.0
   - apiVersion: v2
     appVersion: v1.21.1
-    created: "2026-12-07T20:27:46.016864257Z"
+    created: "2026-12-07T20:33:31.668819916Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -162,7 +215,7 @@ entries:
     version: 3.6.0
   - apiVersion: v2
     appVersion: v1.21.1
-    created: "2026-12-07T20:27:46.009022394Z"
+    created: "2026-12-07T20:33:31.660892486Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -215,7 +268,7 @@ entries:
     version: 3.5.0
   - apiVersion: v2
     appVersion: v1.21.1
-    created: "2026-12-07T20:27:46.001744769Z"
+    created: "2026-12-07T20:33:31.654355565Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -267,7 +320,7 @@ entries:
     version: 3.4.0
   - apiVersion: v2
     appVersion: v1.21.1
-    created: "2026-12-07T20:27:45.994111044Z"
+    created: "2026-12-07T20:33:31.646250813Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -315,7 +368,7 @@ entries:
     version: 3.3.8
   - apiVersion: v2
     appVersion: v1.21.1
-    created: "2026-12-07T20:27:45.988084904Z"
+    created: "2026-12-07T20:33:31.640967405Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -363,7 +416,7 @@ entries:
     version: 3.3.7
   - apiVersion: v2
     appVersion: v1.21.1
-    created: "2026-12-07T20:27:45.981627607Z"
+    created: "2026-12-07T20:33:31.634512579Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -411,7 +464,7 @@ entries:
     version: 3.3.6
   - apiVersion: v2
     appVersion: v1.21.1
-    created: "2026-12-07T20:27:45.9751128Z"
+    created: "2026-12-07T20:33:31.628416642Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -459,7 +512,7 @@ entries:
     version: 3.3.5
   - apiVersion: v2
     appVersion: v1.21.1
-    created: "2026-12-07T20:27:45.968701076Z"
+    created: "2026-12-07T20:33:31.622252317Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -507,7 +560,7 @@ entries:
     version: 3.3.4
   - apiVersion: v2
     appVersion: v1.21.1
-    created: "2026-12-07T20:27:45.962329373Z"
+    created: "2026-12-07T20:33:31.615637584Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -555,7 +608,7 @@ entries:
     version: 3.3.3
   - apiVersion: v2
     appVersion: v1.21.1
-    created: "2026-12-07T20:27:45.956105803Z"
+    created: "2026-12-07T20:33:31.608784022Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -603,7 +656,7 @@ entries:
     version: 3.3.2
   - apiVersion: v2
     appVersion: v1.21.0
-    created: "2026-12-07T20:27:45.949139701Z"
+    created: "2026-12-07T20:33:31.60266122Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -651,7 +704,7 @@ entries:
     version: 3.3.1
   - apiVersion: v2
     appVersion: v1.21.0
-    created: "2026-12-07T20:27:45.943606441Z"
+    created: "2026-12-07T20:33:31.596819111Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -699,7 +752,7 @@ entries:
     version: 3.3.0
   - apiVersion: v2
     appVersion: v1.20.1
-    created: "2026-12-07T20:27:45.93757943Z"
+    created: "2026-12-07T20:33:31.590413473Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -742,7 +795,7 @@ entries:
     version: 3.2.1
   - apiVersion: v2
     appVersion: v1.20.1
-    created: "2026-12-07T20:27:45.931796633Z"
+    created: "2026-12-07T20:33:31.585117697Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -785,7 +838,7 @@ entries:
     version: 3.2.0
   - apiVersion: v2
     appVersion: v1.20.1
-    created: "2026-12-07T20:27:45.92520095Z"
+    created: "2026-12-07T20:33:31.579085411Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -828,7 +881,7 @@ entries:
     version: 3.1.0
   - apiVersion: v2
     appVersion: v1.20.0
-    created: "2026-12-07T20:27:45.919458392Z"
+    created: "2026-12-07T20:33:31.572646152Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -871,7 +924,7 @@ entries:
     version: 3.0.0
   - apiVersion: v2
     appVersion: v1.19.0
-    created: "2026-12-07T20:27:45.914009512Z"
+    created: "2026-12-07T20:33:31.56639715Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -914,7 +967,7 @@ entries:
     version: 2.6.0
   - apiVersion: v2
     appVersion: v1.18.1
-    created: "2026-12-07T20:27:45.908605265Z"
+    created: "2026-12-07T20:33:31.560526548Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -957,7 +1010,7 @@ entries:
     version: 2.5.0
   - apiVersion: v2
     appVersion: v1.17.1
-    created: "2026-12-07T20:27:45.903419843Z"
+    created: "2026-12-07T20:33:31.554897299Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -1000,7 +1053,7 @@ entries:
     version: 2.4.0
   - apiVersion: v2
     appVersion: v1.16.0
-    created: "2026-12-07T20:27:45.898436253Z"
+    created: "2026-12-07T20:33:31.548822209Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -1043,7 +1096,7 @@ entries:
     version: 2.3.0
   - apiVersion: v2
     appVersion: v1.16.0
-    created: "2026-12-07T20:27:45.892876233Z"
+    created: "2026-12-07T20:33:31.543215505Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -1086,7 +1139,7 @@ entries:
     version: 2.2.0
   - apiVersion: v2
     appVersion: v1.14.1
-    created: "2026-12-07T20:27:45.887203903Z"
+    created: "2026-12-07T20:33:31.537699242Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -1129,7 +1182,7 @@ entries:
     version: 2.1.0
   - apiVersion: v2
     appVersion: v1.14.1
-    created: "2026-12-07T20:27:45.881357119Z"
+    created: "2026-12-07T20:33:31.532348207Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -1172,7 +1225,7 @@ entries:
     version: 2.0.1
   - apiVersion: v2
     appVersion: v1.14.0
-    created: "2026-12-07T20:27:45.876096517Z"
+    created: "2026-12-07T20:33:31.526931258Z"
     dependencies:
     - alias: memcached-frontend
       condition: memcached-frontend.enabled
@@ -1212,7 +1265,7 @@ entries:
     version: 2.0.0
   - apiVersion: v2
     appVersion: v1.13.0
-    created: "2026-12-07T20:27:45.870862318Z"
+    created: "2026-12-07T20:33:31.521541986Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1273,7 +1326,7 @@ entries:
     version: 1.7.0
   - apiVersion: v2
     appVersion: v1.11.1
-    created: "2026-12-07T20:27:45.865776377Z"
+    created: "2026-12-07T20:33:31.516165017Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1334,7 +1387,7 @@ entries:
     version: 1.6.0
   - apiVersion: v2
     appVersion: v1.11.1
-    created: "2026-12-07T20:27:45.861170174Z"
+    created: "2026-12-07T20:33:31.510752039Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1395,7 +1448,7 @@ entries:
     version: 1.5.1
   - apiVersion: v2
     appVersion: v1.11.1
-    created: "2026-12-07T20:27:45.855660976Z"
+    created: "2026-12-07T20:33:31.504839634Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1456,7 +1509,7 @@ entries:
     version: 1.5.0
   - apiVersion: v2
     appVersion: v1.11.1
-    created: "2026-12-07T20:27:45.850404565Z"
+    created: "2026-12-07T20:33:31.499410843Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1517,7 +1570,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: v1.11.0
-    created: "2026-12-07T20:27:45.844841065Z"
+    created: "2026-12-07T20:33:31.494039187Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1578,7 +1631,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: v1.11.0
-    created: "2026-12-07T20:27:45.839656348Z"
+    created: "2026-12-07T20:33:31.489191966Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1639,7 +1692,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: v1.10.0
-    created: "2026-12-07T20:27:45.834846563Z"
+    created: "2026-12-07T20:33:31.484452528Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1700,7 +1753,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: v1.10.0
-    created: "2026-12-07T20:27:45.82989927Z"
+    created: "2026-12-07T20:33:31.47940832Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1761,7 +1814,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: v1.10.0
-    created: "2026-12-07T20:27:45.825766119Z"
+    created: "2026-12-07T20:33:31.473586001Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1822,7 +1875,7 @@ entries:
     version: 1.0.0
   - apiVersion: v2
     appVersion: v1.10.0
-    created: "2026-12-07T20:27:45.820379961Z"
+    created: "2026-12-07T20:33:31.467953723Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1883,7 +1936,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: v1.9.0
-    created: "2026-12-07T20:27:45.815233899Z"
+    created: "2026-12-07T20:33:31.46281629Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1940,7 +1993,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: v1.9.0
-    created: "2026-12-07T20:27:45.81098794Z"
+    created: "2026-12-07T20:33:31.45796923Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -1997,7 +2050,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: v1.7.0
-    created: "2026-12-07T20:27:45.807211331Z"
+    created: "2026-12-07T20:33:31.453926511Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -2053,7 +2106,7 @@ entries:
     version: 0.4.1
   - apiVersion: v2
     appVersion: v1.7.0
-    created: "2026-12-07T20:27:45.802780367Z"
+    created: "2026-12-07T20:33:31.449808608Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -2109,7 +2162,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: v1.6.0
-    created: "2026-12-07T20:27:45.79996647Z"
+    created: "2026-12-07T20:33:31.446799356Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -2165,7 +2218,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: v1.4.0
-    created: "2026-12-07T20:27:45.797033617Z"
+    created: "2026-12-07T20:33:31.44360879Z"
     dependencies:
     - alias: memcached
       condition: memcached.enabled
@@ -2196,4 +2249,4 @@ entries:
     urls:
     - https://cortexproject.github.io/cortex-helm-chart/cortex-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-07T20:27:45.78708661Z"
+generated: "2026-12-07T20:33:31.432501501Z"
