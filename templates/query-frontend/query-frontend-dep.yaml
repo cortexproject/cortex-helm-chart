@@ -9,7 +9,9 @@ metadata:
   annotations:
     {{- toYaml .Values.query_frontend.annotations | nindent 4 }}
 spec:
+  {{- if not (and .Values.query_frontend.autoscaling.enabled .Values.query_scheduler.enabled) }}
   replicas: {{ .Values.query_frontend.replicas }}
+  {{- end }}
   selector:
     matchLabels:
       {{- include "cortex.queryFrontendSelectorLabels" . | nindent 6 }}
